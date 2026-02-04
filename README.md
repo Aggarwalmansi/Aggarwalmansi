@@ -1,5 +1,27 @@
 # About Me:
-Hi, I’m Mansi— a full-stack developer who enjoys building meaningful, real-world products, not just features.<br><br>I like working on projects that solve actual problems, especially in areas where technology can simplify messy human processes. Recently, I built OccasionOS, a collaborative event-services platform focused on making Indian catering decisions transparent, calm, and structured through real-time collaboration.<br><br>I enjoy:<br><br>Designing end-to-end systems (from user experience to backend logic)<br><br>Working with real-time features, clean workflows, and role-based systems<br><br>Turning vague problems into clear, usable solutions<br><br>I care a lot about:<br><br>Purposeful products<br><br>Thoughtful UX<br><br>Code that’s understandable, maintainable, and production-ready<br><br>I’m always open to collaborating on projects with intent — whether that’s building something useful for people, improving developer experience, or exploring ideas that have a positive impact.<br><br>If you enjoy working on projects that are practical, inspiring, and thoughtfully engineered, I’d love to connect.
+Hi, I’m Mansi — a full-stack developer focused on building meaningful, real-world products, not just shipping features.
+
+I enjoy working on problems where technology can bring clarity to complex, human-driven processes. Recently, I built OccasionOS, a collaborative event-services platform designed to make Indian catering decisions more transparent, structured, and stress-free through real-time collaboration.
+
+I enjoy:
+
+Designing end-to-end systems, from user experience to backend logic
+
+Building real-time, role-based workflows that scale cleanly
+
+Turning vague or unstructured problems into clear, usable solutions
+
+I care deeply about:
+
+Purpose-driven products
+
+Thoughtful, human-centered UX
+
+Clean, maintainable, production-ready code
+
+I’m always open to collaborating on projects with intent — whether that’s solving real user problems, improving developer experience, or building systems that create positive impact.
+
+If you enjoy working on practical, well-engineered products that are built with care, I’d be happy to connect.
 
 
 ## Socials:
